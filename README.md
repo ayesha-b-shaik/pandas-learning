@@ -1,8 +1,8 @@
 # pandas-learning
 A collection of Pandas exercises, projects, and notes.
-# 🐼 California Housing Data Analysis with Pandas
+# California Housing Data Analysis with Pandas
 
-## 📌 Project Overview
+## Project Overview
 
 This project was completed as part of my Python and Pandas learning journey.
 
@@ -10,7 +10,7 @@ Using the California Housing dataset, I explored, cleaned, transformed, and anal
 
 ---
 
-## 📊 Skills Demonstrated
+## Skills Demonstrated
 
 - Loading and exploring datasets
 - DataFrame inspection
@@ -25,7 +25,7 @@ Using the California Housing dataset, I explored, cleaned, transformed, and anal
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -33,13 +33,13 @@ Using the California Housing dataset, I explored, cleaned, transformed, and anal
 
 ---
 
-## 📁 Dataset
+## Dataset
 
 California Housing Dataset
 
 ---
 
-## 🎯 Key Learning Outcomes
+## Key Learning Outcomes
 
 During this project, I learned how to:
 
